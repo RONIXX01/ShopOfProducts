@@ -1,0 +1,24 @@
+body{
+  margin-top: 0px;
+  background-color: #F6E1E1;
+}
+.App {
+  text-align: center;
+}
+.content{
+  display: flex;
+  width: 100%;
+}
+header{
+  text-align: center; 
+  align-items: center; 
+  justify-content: center;
+  display: flex;
+  margin-left: 10px;
+  margin-right: 10px;
+  width: 100%;
+  height: 90px;
+  background-color: #B1474E;
+  border-bottom-left-radius: 30px;
+  border-bottom-right-radius: 30px;
+}
