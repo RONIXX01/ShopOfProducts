@@ -1,24 +1,82 @@
+* {
+  box-sizing: border-box;
+}
 body{
   margin-top: 0px;
   background-color: #F6E1E1;
+  margin-left: 10px;
+  margin-right: 10px;
 }
 .App {
   text-align: center;
 }
+.container {
+  max-width: 1400px;
+  margin: 0 auto;
+}
 .content{
+  margin-top: 16px;
   display: flex;
   width: 100%;
 }
-header{
-  text-align: center; 
-  align-items: center; 
-  justify-content: center;
+header {
+  padding: 20px;
   display: flex;
-  margin-left: 10px;
-  margin-right: 10px;
-  width: 100%;
+  justify-content: space-between;
+  align-items: center;
   height: 90px;
   background-color: #B1474E;
   border-bottom-left-radius: 30px;
   border-bottom-right-radius: 30px;
+}
+.right input,
+.right button {
+  height: 50px;
+  border-radius: 15px;
+  font-size: 25px;
+  border: none;
+  outline: none;
+
+}
+.right {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.right button {
+  background-color: white;
+  width: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.right input:hover,
+.right button:hover,
+.search:hover input{
+  transition: 0.2s;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.9);
+}
+
+.search {
+  position: relative;
+}
+.search input {
+  padding-left: 50px;
+}
+.search span {
+  position: absolute;
+  padding-left: 12.5px;
+  padding-top: 8px;
+  font-size: 20px;
+}
+#header-logo{
+  width: 50px;
+  height: 50px;
+}
+.logo {
+  display: flex;
+  align-items: center;
+  text-decoration: none;
 }

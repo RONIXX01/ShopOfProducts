@@ -7,7 +7,7 @@ import Main from './components/Main.jsx';
 
 function App() {
   return (
-  <div className="layout">
+  <div className="container">
     <Header />
 
     <div className="content">
